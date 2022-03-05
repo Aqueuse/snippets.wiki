@@ -10,6 +10,12 @@ Utile pour :
 
 # Comment ça marche ?
 
+Via des requêtes HTTP un peu costaudes car elles nécessitent un access token afin de s'authentifier. Pour obtenir cet access token, il faut créer une application ici : [https://dev.twitch.tv/console/apps/create](https://dev.twitch.tv/console/apps/create)
+
+Exemple :
+
+
+
 ## s'authentifier
 
 ## Tester rapidement avec Postman
