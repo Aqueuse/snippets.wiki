@@ -42,18 +42,26 @@ POST https://id.twitch.tv/oauth2/token
     &scope=<space-separated list of scopes>
 ```
 
-C'est à dire une requête de type **POST** dont l'url est https://id.twitch.tv/oauth2/token?client_id=\<your client ID\>&client_secret=\<your client secret\>&grant_type=client_credentials&scope=\<space-separated list of scopes\>
+C'est à dire une requête de type **POST** dont l'url est ```https://id.twitch.tv/oauth2/token?client_id=<your client ID>&client_secret=<your client secret>&grant_type=client_credentials&scope=<space-separated list of scopes>```
 
 À la place des \<mots entre crochets\> il convient de mettre les renseignements nécessaires. 
 
-Par exemple _client_id=\<your client ID\>_ deviendra _client_id=0123456 si par un incroyable hasard votre client id est 0123456  😉
+Par exemple _client_id=\<your client ID\>_ deviendra _client_id=0123456_ si par un incroyable hasard votre client id est 0123456  😉
 
 ## Tester rapidement avec Postman
 
-Pour ne pas perdre de temps à écrire du code sans avoir la certitude que votre access token et votre requête fonctionne, il existe notamment un logiciel dédié à l'écriture de requête qui peut vous faire gagner beaucoup de temps : **[Postman](https://www.postman.com/)**
+Pour ne pas perdre de temps à écrire du code sans avoir la certitude que votre votre requête fonctionne, il existe notamment un logiciel dédié à l'écriture de requêtes qui peut vous faire gagner beaucoup de temps : **[Postman](https://www.postman.com/)**
 
-Voilà ce que ça donne dans Postman et quel résultat cela me renvoie.
+Voilà ce que ma demande d'access token donne dans Postman et quel résultat cela me renvoie.
 
 <img src="https://github.com/Aqueuse/snippets/blob/main/ressources/twitch_app3.png" width="50%" height="auto" alt="postman access token">
 
 Notez comme j'ai habilement caché mon secret et mon access token avec un crayon rouge sous paint 😎
+
+Note : un access token a une durée de vie comme vous pouvez le voir. Régulièrement, il vous faudra le rafraichir en refaisant cette requête. Sa durée de vie est affichée dans la réponse, il s'agit de _expires_in_. À vous de gérer ça dans votre code.
+
+## Mais quels scopes demander ? Comment je sais ?
+
+La [documentation de l'API](https://dev.twitch.tv/docs/authentication/#scopes) est votre amie. Il vous faudra parfois tenter d'en ajouter une de plus pour décoincer des engrenages mal huilé. Tenez bon, vous y êtes presque !
+
+
