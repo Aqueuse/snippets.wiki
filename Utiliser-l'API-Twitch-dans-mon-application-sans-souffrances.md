@@ -62,6 +62,10 @@ Note : un access token a une durée de vie comme vous pouvez le voir. Régulièr
 
 ## Mais quels scopes demander ? Comment je sais ?
 
-La [documentation de l'API](https://dev.twitch.tv/docs/authentication/#scopes) est votre amie. Il vous faudra parfois tenter d'en ajouter une de plus pour décoincer des engrenages mal huilé. Tenez bon, vous y êtes presque !
+La [documentation](https://dev.twitch.tv/docs/authentication/#scopes) est votre amie. Il vous faudra parfois tenter d'en ajouter un de plus pour décoincer des engrenages mal huilés. Tenez bon, vous y êtes presque !
 
+# La suite
 
+Maintenant que vous avez trouvé comment récupérer les bons *access token*, l'API vous ouvre grand les bras. À vous de jouer maintenant, écrivez vos requêtes selon votre langage en vous référant à la [documentation de l'API](https://dev.twitch.tv/docs/api/reference) et codez, codez, codez !
+
+Faites bon usage de cette API, n'abusez pas de sa générosité et pensez bien à garder vos *secrets* et *access token* privés, hors de votre code si possible, dans un fichier que vous saurez protéger ❤
