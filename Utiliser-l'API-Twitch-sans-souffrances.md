@@ -10,7 +10,11 @@ Utile pour :
 
 # Comment ça marche ?
 
-Via des requêtes HTTP un peu costaudes car elles nécessitent un access token afin de s'authentifier. Pour obtenir cet access token, il faut créer une application ici : [https://dev.twitch.tv/console/apps/create](https://dev.twitch.tv/console/apps/create)
+Via des requêtes HTTP un peu costaudes car elles nécessitent un _access token_ afin de s'authentifier et d'aboutir à un résultat. C'est comme une clé d'accès, qui vous permet de montrer patte blanche (et à Twitch de lutter contre les excès). 
+
+Pour obtenir cet _access token_, il faut créer une application ici : [https://dev.twitch.tv/console/apps/create](https://dev.twitch.tv/console/apps/create)
+
+
 
 Exemple :
 
