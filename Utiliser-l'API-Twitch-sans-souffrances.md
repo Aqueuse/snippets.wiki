@@ -14,14 +14,15 @@ Via des requêtes HTTP un peu costaudes car elles nécessitent un _access token_
 
 Pour obtenir cet _access token_, il faut créer une application ici : [https://dev.twitch.tv/console/apps/create](https://dev.twitch.tv/console/apps/create)
 
-![create application twitch page](https://github.com/Aqueuse/snippets/blob/main/ressources/twitch_app1.png)
+<img src="https://github.com/Aqueuse/snippets/blob/main/ressources/twitch_app1.png" width="50%" height="auto" alt="create application twitch page">
+
+## Et mon access token dans tout ça ?
 
 Une fois l'application créée en bonne et due forme, vous devriez arriver sur cette page. Cliquez en bas sur **nouveau secret** pour générer votre access token. Conservez le en lieu sûr et ne le montrer à personne, c'est aussi sensible qu'un mot de passe.
 
-![twitch app page](https://github.com/Aqueuse/snippets/blob/main/ressources/twitch_app2.png)
-
-## s'authentifier
+<img src="https://github.com/Aqueuse/snippets/blob/main/ressources/twitch_app2.png" width="50%" height="auto" alt="twitch app page">
 
 ## Tester rapidement avec Postman
 
-[https://www.postman.com/](https://www.postman.com/)
+Pour ne pas perdre de temps à écrire du code sans avoir la certitude que votre access token et votre requête fonctionne, il existe notamment un logiciel dédié à l'écriture de requête qui peut vous faire gagner beaucoup de temps : **[Postman](https://www.postman.com/)**
+
