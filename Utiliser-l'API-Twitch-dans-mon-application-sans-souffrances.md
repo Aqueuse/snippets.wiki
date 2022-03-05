@@ -42,9 +42,9 @@ POST https://id.twitch.tv/oauth2/token
     &scope=<space-separated list of scopes>
 ```
 
-C'est à dire une requête de type **POST** dont l'url est https://id.twitch.tv/oauth2/token?client_id=<your client ID>&client_secret=<your client secret>&grant_type=client_credentials&scope=<space-separated list of scopes>
+C'est à dire une requête de type **POST** dont l'url est https://id.twitch.tv/oauth2/token?client_id=\<your client ID\>&client_secret=\<your client secret\>&grant_type=client_credentials&scope=\<space-separated list of scopes\>
 
-À la place des <mots entre crochets> il convient de mettre les renseignements nécessaires. 
+À la place des \<mots entre crochets\> il convient de mettre les renseignements nécessaires. 
 
 Par exemple _client_id=\<your client ID\>_ deviendra _client_id=0123456 si par un incroyable hasard votre client id est 0123456  😉
 
@@ -52,3 +52,8 @@ Par exemple _client_id=\<your client ID\>_ deviendra _client_id=0123456 si par u
 
 Pour ne pas perdre de temps à écrire du code sans avoir la certitude que votre access token et votre requête fonctionne, il existe notamment un logiciel dédié à l'écriture de requête qui peut vous faire gagner beaucoup de temps : **[Postman](https://www.postman.com/)**
 
+Voilà ce que ça donne dans Postman et quel résultat cela me renvoie.
+
+<img src="https://github.com/Aqueuse/snippets/blob/main/ressources/twitch_app3.png" width="50%" height="auto" alt="postman access token">
+
+Notez comme j'ai habilement caché mon secret et mon access token avec un crayon rouge sous paint 😎
