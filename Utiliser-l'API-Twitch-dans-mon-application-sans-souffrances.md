@@ -18,9 +18,17 @@ Pour obtenir cet _access token_, il faut créer une application ici : [https://d
 
 ## Et mon access token dans tout ça ?
 
-Une fois l'application créée en bonne et due forme, vous devriez arriver sur cette page. Cliquez en bas sur **nouveau secret** pour générer votre access token. Conservez le en lieu sûr et ne le montrer à personne, c'est aussi sensible qu'un mot de passe.
+Une fois l'application créée en bonne et due forme, vous devriez arriver sur cette page. Cliquez en bas sur **nouveau secret** pour générer votre secret.
+
+Ce secret vous permettra de demander un access token, en renseignant les scopes, cet à dire les autorisations dont vous avez besoin. Conservez ce secret en lieu sûr et ne le montrer à personne, c'est aussi sensible qu'un mot de passe.
 
 <img src="https://github.com/Aqueuse/snippets/blob/main/ressources/twitch_app2.png" width="50%" height="auto" alt="twitch app page">
+
+## Demander un access token
+
+Il existe plusieurs méthodes d'autorisation selon les cas. Celle qui nous intéresse est l'**app access token**. En effet, nous ne voulons pas demander l'autorisation d'un utilisateur quand il utilise notre application, nous restons de machine à machine.
+
+<sub>(si tel n'est pas votre cas, reportez vous à [cet article](https://dev.twitch.tv/docs/authentication#getting-tokens) pour trouver la méthode qu'il vous faut)</sub>
 
 ## Tester rapidement avec Postman
 
