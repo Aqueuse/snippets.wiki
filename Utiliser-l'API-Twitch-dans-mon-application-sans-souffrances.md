@@ -70,6 +70,6 @@ La [documentation](https://dev.twitch.tv/docs/authentication/#scopes) est votre 
 
 # La suite
 
-Maintenant que vous avez trouvé comment récupérer les bons *access token*, l'API vous ouvre grand les bras. À vous de jouer maintenant, écrivez vos requêtes selon votre langage en vous référant à la [documentation de l'API](https://dev.twitch.tv/docs/api/reference) et codez, codez, codez !
+Maintenant que vous avez trouvé comment récupérer les bons **access token**, l'API vous ouvre grand les bras. À vous de jouer maintenant, écrivez vos requêtes selon votre langage en vous référant à la [documentation de l'API](https://dev.twitch.tv/docs/api/reference) et codez, codez, codez !
 
-Faites bon usage de cette API, n'abusez pas de sa générosité et pensez bien à garder vos *secrets* et *access token* privés, hors de votre code si possible, dans un fichier que vous saurez protéger ❤
+Faites bon usage de cette API, n'abusez pas de sa générosité et pensez bien à garder vos **secrets** et **access token** privés, hors de votre code si possible, dans un fichier que vous saurez protéger ❤
