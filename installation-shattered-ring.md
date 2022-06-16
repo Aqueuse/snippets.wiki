@@ -1,3 +1,7 @@
+Au premier lancement du jeu, configurer le profile en cliquant dessus  :  
+
+
+
 **Tout prendre en 1.16.5**
 * https://www.curseforge.com/minecraft/modpacks/shattered-ring
 
