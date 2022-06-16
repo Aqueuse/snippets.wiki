@@ -1,5 +1,5 @@
 
-**Tout prendre en 1.16.5**
+# Tout prendre pour minecraft 1.16.5
 * https://www.curseforge.com/minecraft/modpacks/shattered-ring
 
 Installer en plus :
