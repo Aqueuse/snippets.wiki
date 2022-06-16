@@ -4,7 +4,7 @@
 
 Installer en plus :
 
-* https://optifine.net/downloads
+* https://github.com/Aqueuse/snippets/blob/main/ressources/minecraft-shattered-ring/OptiFine_1.16.5_HD_U_G8.jar
 * https://www.curseforge.com/minecraft/mc-mods/conquest-reforged/download 
 * https://www.curseforge.com/minecraft/mc-mods/callable-horses/files/3090832
 * https://www.curseforge.com/minecraft/mc-mods/randompatches-forge/files/3211323
