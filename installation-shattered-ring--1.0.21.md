@@ -1,16 +1,15 @@
 
-# Tout prendre pour minecraft 1.16.5
-* https://www.curseforge.com/minecraft/modpacks/shattered-ring
+téléchargez :
 
-Installer en plus :
+https://github.com/Aqueuse/snippets/blob/main/ressources/minecraft-shattered-ring/Shattered%20Ring%20For%20Server-0.0.1.zip
 
-* https://github.com/Aqueuse/snippets/blob/main/ressources/minecraft-shattered-ring/OptiFine_1.16.5_HD_U_G8.jar
-* https://www.curseforge.com/minecraft/mc-mods/conquest-reforged/download 
-* https://www.curseforge.com/minecraft/mc-mods/callable-horses/files/3090832
-* https://www.curseforge.com/minecraft/mc-mods/randompatches-forge/files/3211323
+installer Curseforge
 
-=> dans le dossier mods (curseforge/instances/Shattered Ring/mods)
+Create custom profile
 
+import
+
+Create custom profile, import 
 
 # CONFIGURATION PREMIER LANCEMENT
 
