@@ -1,19 +1,21 @@
+* installez Curseforge : https://download.curseforge.com/
 
-téléchargez :
+* téléchargez le modpack : https://github.com/Aqueuse/snippets/blob/main/ressources/minecraft-shattered-ring/Shattered%20Ring%20For%20Server-0.0.1.zip
 
-https://github.com/Aqueuse/snippets/blob/main/ressources/minecraft-shattered-ring/Shattered%20Ring%20For%20Server-0.0.1.zip
+* Lancez Curseforge
 
-installer Curseforge
+* Dans Curseforge, choisissez *Create custom profile*
 
-Create custom profile
+<img src="https://raw.githubusercontent.com/Aqueuse/snippets/main/ressources/minecraft-shattered-ring/Capture6.PNG" width="30%" height="auto">
 
-import
+* importez le zip
 
-Create custom profile, import 
+<img src="https://raw.githubusercontent.com/Aqueuse/snippets/main/ressources/minecraft-shattered-ring/Capture7.PNG" width="30%" height="auto">
 
-# CONFIGURATION PREMIER LANCEMENT
 
-Au premier lancement du jeu, configurer le profile en cliquant dessus  :  
+# ATTENTION, IMPORTANT : CONFIGURATION PREMIER LANCEMENT
+
+Au premier lancement du jeu, configurez le profil en cliquant dessus  : 
 
 <img src="https://raw.githubusercontent.com/Aqueuse/snippets/main/ressources/minecraft-shattered-ring/Capture.PNG" width="30%" height="auto">
 
